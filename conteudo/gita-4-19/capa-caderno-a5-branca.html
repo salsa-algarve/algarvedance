@@ -24,6 +24,35 @@ body{font-family:'Outfit',sans-serif;color:#111;}
 .label{margin-top:6mm;display:flex;justify-content:center;gap:5mm;font-size:6.6pt;letter-spacing:.2em;text-transform:uppercase;color:#444;}
 .label span{display:inline-flex;align-items:flex-end;gap:1.5mm;}
 .label i{display:inline-block;width:13mm;border-bottom:.2mm solid #444;height:3mm;}
+.page{page-break-after:always;break-after:page;}
+.page:last-child{page-break-after:auto;break-after:auto;}
+
+/* interior */
+.back{text-align:left;}
+.bref{display:flex;justify-content:space-between;font-size:7pt;letter-spacing:.3em;text-transform:uppercase;font-weight:500;color:#444;}
+.h{font-family:'Cormorant Garamond',serif;font-weight:700;font-size:21pt;line-height:1.05;margin-top:7mm;}
+.h em{font-style:italic;font-weight:500;}
+.sub{font-size:7.8pt;color:#444;margin-top:1.6mm;}
+.cols{display:grid;grid-template-columns:1fr 1fr;gap:3.5mm;margin-top:6mm;}
+.col{border:.25mm solid #999;border-radius:1.5mm;padding:3.4mm 3.6mm 3mm;}
+.col.strong{border:.5mm solid #111;}
+.col h4{font-size:6.4pt;letter-spacing:.24em;text-transform:uppercase;font-weight:500;margin-bottom:2mm;}
+.col p{font-family:'Cormorant Garamond',serif;font-size:10.2pt;line-height:1.24;}
+.col:not(.strong) p{color:#444;}
+.sec{font-size:6.8pt;letter-spacing:.26em;text-transform:uppercase;font-weight:500;margin:7mm 0 3mm;}
+.step{display:grid;grid-template-columns:7mm 1fr;margin-bottom:3.2mm;}
+.step .n{font-family:'Cormorant Garamond',serif;font-weight:700;font-size:16pt;line-height:.9;}
+.step .t{font-size:8.2pt;line-height:1.42;}
+.step .t b{font-weight:500;}
+.step .t q{font-family:'Cormorant Garamond',serif;font-style:italic;font-size:10.4pt;quotes:"«" "»";}
+.reflect{margin-top:3mm;border:.25mm solid #111;border-radius:1.5mm;padding:3.6mm 4mm 3mm;}
+.reflect ul{list-style:none;}
+.reflect li{font-family:'Cormorant Garamond',serif;font-style:italic;font-size:10.6pt;line-height:1.3;padding-left:4mm;position:relative;margin-bottom:1.4mm;}
+.reflect li::before{content:"–";position:absolute;left:0;font-style:normal;}
+.close{margin-top:auto;border-top:.25mm solid #999;padding-top:4mm;display:flex;justify-content:space-between;align-items:flex-end;gap:4mm;}
+.cq{font-family:'Cormorant Garamond',serif;font-size:12.6pt;line-height:1.2;font-weight:700;}
+.cq i{font-weight:500;}
+.sig{font-size:6.2pt;letter-spacing:.22em;text-transform:uppercase;color:#444;text-align:right;line-height:1.6;white-space:nowrap;}
 </style>
 </head>
 <body>
@@ -52,6 +81,41 @@ body{font-family:'Outfit',sans-serif;color:#111;}
   <p class="pt">Aquele cujos empreendimentos estão livres do desejo de gratificação dos sentidos e cujas ações foram queimadas pelo fogo do conhecimento perfeito é considerado sábio pelos sábios.</p>
 
   <div class="label"><span>Caderno nº <i></i></span><span>de <i></i></span><span>a <i></i></span></div>
+</section>
+
+<!-- ============ INTERIOR DA CAPA ============ -->
+<section class="page back">
+  <div class="bref"><span>Para os dias sem resultados</span><span>4.19</span></div>
+
+  <h2 class="h">A ação continua.<br><em>A motivação transforma-se.</em></h2>
+  <p class="sub">Não preciso de largar a ambição. Preciso de saber de onde ela vem.</p>
+
+  <div class="cols">
+    <div class="col"><h4>Ego</h4>
+      <p>Preciso de crescer para provar o meu valor. Se outro professor enche a sala, sinto que o meu trabalho vale menos.</p></div>
+    <div class="col strong"><h4>Propósito</h4>
+      <p>Quero crescer porque acredito no que ensino. Meço-me pela experiência de quem entrou hoje na sala.</p></div>
+  </div>
+
+  <h3 class="sec">Quando a frustração chegar</h3>
+  <div class="step"><div class="n">1</div><div class="t"><b>Nomeia.</b> <q>Estou a medir o meu valor pelos números de outra pessoa.</q></div></div>
+  <div class="step"><div class="n">2</div><div class="t"><b>Volta ao que controlas.</b> Quem esteve hoje na aula saiu melhor do que entrou? O que posso melhorar na próxima?</div></div>
+  <div class="step"><div class="n">3</div><div class="t"><b>Separa estratégia de ego.</b> Se faltam alunos, é um problema de trabalho — escreve 1 ação • para amanhã. Se falta reconhecimento, é um problema de ego — risca e segue.</div></div>
+  <div class="step"><div class="n">4</div><div class="t"><b>Oferece o resultado.</b> Faço o melhor que sei e entrego o fruto. A colheita não é minha.</div></div>
+
+  <div class="reflect">
+    <h3 class="sec" style="margin:0 0 2.4mm">Antes de um objetivo novo, responde com honestidade</h3>
+    <ul>
+      <li>Porque quero alcançar isto?</li>
+      <li>Se nunca ninguém o reconhecesse, continuaria a ser importante?</li>
+      <li>Caminho por convicção — ou por necessidade de provar alguma coisa?</li>
+    </ul>
+  </div>
+
+  <div class="close">
+    <p class="cq">Não estou aqui para provar que sei ensinar.<br><i>Estou aqui para ensinar.</i></p>
+    <p class="sig">jñānāgni<br>o fogo do<br>conhecimento</p>
+  </div>
 </section>
 </body>
 </html>
