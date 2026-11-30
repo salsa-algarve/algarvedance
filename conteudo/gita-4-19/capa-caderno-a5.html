@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+<meta charset="UTF-8">
+<title>Capa Caderno — Gītā 4.19</title>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500;1,600&family=Outfit:wght@300;400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --dark:#13100E; --cream:#F7F0E6; --gold:#C08B2A; --gold-soft:#D9AE5F;
+  --red:#B8312F; --muted:#7A6A58; --warm:#E2CEAF;
+}
+@page{size:148mm 210mm;margin:0;}
+*{margin:0;padding:0;box-sizing:border-box;}
+html,body{background:#555;}
+body{font-family:'Outfit',sans-serif;-webkit-print-color-adjust:exact;print-color-adjust:exact;}
+.page{width:148mm;height:210mm;position:relative;overflow:hidden;page-break-after:always;break-after:page;}
+.page:last-child{page-break-after:auto;break-after:auto;}
+
+/* ---------- FRENTE ---------- */
+.front{background:var(--dark);color:var(--cream);padding:13mm 13mm 11mm;display:flex;flex-direction:column;}
+.front::before{content:"";position:absolute;inset:6mm;border:0.3mm solid rgba(192,139,42,.45);pointer-events:none;}
+.front::after{content:"";position:absolute;inset:7.2mm;border:0.15mm solid rgba(192,139,42,.22);pointer-events:none;}
+.ref{display:flex;justify-content:space-between;align-items:center;font-size:7.2pt;letter-spacing:.32em;text-transform:uppercase;color:var(--gold);font-weight:500;}
+.ref .dot{width:1.2mm;height:1.2mm;border-radius:50%;background:var(--red);}
+.flame{display:block;margin:0 auto 7mm;width:28mm;height:auto;}
+.title{font-family:'Cormorant Garamond',serif;text-align:center;line-height:.98;}
+.title .l1{font-size:30pt;font-weight:500;color:var(--warm);font-style:italic;}
+.title .l2{font-size:35pt;font-weight:700;color:var(--gold-soft);margin-top:2.5mm;}
+.front .spacer:last-of-type{flex:1.15;}
+.verse{margin-top:4mm;}
+.rule{width:18mm;height:.3mm;background:var(--red);margin:6.5mm auto;}
+.question{font-family:'Cormorant Garamond',serif;font-style:italic;text-align:center;font-size:13.2pt;line-height:1.32;color:var(--cream);padding:0 4mm;}
+.question b{font-style:normal;font-weight:600;color:var(--gold-soft);}
+.spacer{flex:1;}
+.verse{text-align:center;font-family:'Cormorant Garamond',serif;}
+.verse .skt{font-style:italic;font-size:8.6pt;line-height:1.45;color:var(--warm);opacity:.92;}
+.verse .pt{font-family:'Outfit',sans-serif;font-weight:300;font-size:6.6pt;line-height:1.55;color:var(--cream);opacity:.66;margin-top:2.6mm;padding:0 3mm;}
+.label{margin-top:6mm;display:flex;justify-content:center;gap:5mm;font-size:6.4pt;letter-spacing:.2em;text-transform:uppercase;color:var(--muted);}
+.label span{display:inline-flex;align-items:flex-end;gap:1.5mm;}
+.label i{display:inline-block;width:13mm;border-bottom:.2mm solid var(--muted);height:3mm;}
+
+/* ---------- VERSO (interior da capa) ---------- */
+.back{background:var(--cream);color:var(--dark);padding:13mm 13mm 11mm;display:flex;flex-direction:column;}
+.back .ref{color:var(--muted);}
+.h{font-family:'Cormorant Garamond',serif;font-weight:700;font-size:21pt;line-height:1.05;margin-top:7mm;}
+.h em{color:var(--red);font-style:italic;font-weight:600;}
+.sub{font-size:7.6pt;color:var(--muted);margin-top:1.6mm;font-weight:400;letter-spacing:.02em;}
+.cols{display:grid;grid-template-columns:1fr 1fr;gap:3.5mm;margin-top:6mm;}
+.col{border-radius:1.6mm;padding:3.6mm 3.6mm 3.2mm;}
+.col.ego{background:#EADFCF;}
+.col.prop{background:var(--dark);color:var(--cream);}
+.col h4{font-size:6.4pt;letter-spacing:.24em;text-transform:uppercase;font-weight:600;margin-bottom:2.2mm;}
+.col.ego h4{color:var(--red);}
+.col.prop h4{color:var(--gold-soft);}
+.col p{font-family:'Cormorant Garamond',serif;font-size:10.2pt;line-height:1.24;}
+.col.ego p{color:#4a3d31;}
+.steps{margin-top:7mm;}
+.steps h3{font-size:6.8pt;letter-spacing:.28em;text-transform:uppercase;font-weight:600;color:var(--gold);margin-bottom:3mm;}
+.step{display:grid;grid-template-columns:7mm 1fr;align-items:start;margin-bottom:3.4mm;}
+.step .n{font-family:'Cormorant Garamond',serif;font-weight:700;font-size:16pt;line-height:.9;color:var(--red);}
+.step .t{font-size:8.2pt;line-height:1.42;}
+.step .t b{font-weight:600;}
+.step .t q{font-family:'Cormorant Garamond',serif;font-style:italic;font-size:10.4pt;quotes:"«" "»";}
+.reflect{margin-top:3mm;border:.25mm solid rgba(192,139,42,.55);border-radius:1.6mm;padding:3.6mm 4mm 3.2mm;}
+.reflect h3{font-size:6.4pt;letter-spacing:.24em;text-transform:uppercase;font-weight:600;color:var(--gold);margin-bottom:2.4mm;}
+.reflect ul{list-style:none;}
+.reflect li{font-family:'Cormorant Garamond',serif;font-style:italic;font-size:10.6pt;line-height:1.3;padding-left:4mm;position:relative;margin-bottom:1.4mm;}
+.reflect li::before{content:"–";position:absolute;left:0;color:var(--red);font-style:normal;}
+.close{margin-top:auto;border-top:.25mm solid rgba(122,106,88,.4);padding-top:4mm;display:flex;justify-content:space-between;align-items:flex-end;gap:4mm;}
+.close .q{font-family:'Cormorant Garamond',serif;font-size:12.6pt;line-height:1.2;font-weight:600;}
+.close .q span{color:var(--red);font-style:italic;font-weight:500;}
+.close .sig{font-size:6.2pt;letter-spacing:.22em;text-transform:uppercase;color:var(--muted);white-space:nowrap;text-align:right;line-height:1.6;}
+
+@media screen{
+  body{display:flex;flex-direction:column;align-items:center;gap:10mm;padding:10mm 0;}
+  .page{box-shadow:0 4mm 12mm rgba(0,0,0,.45);}
+}
+@media print{html,body{background:none;}}
+</style>
+</head>
+<body>
+
+<!-- ============ FRENTE ============ -->
+<section class="page front">
+  <div class="ref"><span>Bhagavad-gītā</span><span class="dot"></span><span>4 · 19</span></div>
+
+  <div class="spacer"></div>
+
+  <svg class="flame" viewBox="0 0 100 130" fill="none" aria-hidden="true">
+    <path d="M50 6 C58 30 82 44 82 78 C82 104 66 122 50 122 C34 122 18 104 18 78 C18 58 30 50 34 34 C40 46 42 54 46 58 C48 40 46 24 50 6 Z"
+          stroke="#C08B2A" stroke-width="2.2" stroke-linejoin="round"/>
+    <path d="M50 58 C55 72 66 80 66 96 C66 109 58 116 50 116 C42 116 34 109 34 96 C34 86 40 82 42 72 C45 78 47 82 49 84 C51 76 50 68 50 58 Z"
+          fill="#B8312F" opacity=".9"/>
+    <line x1="22" y1="127" x2="78" y2="127" stroke="#C08B2A" stroke-width="1.2" opacity=".55"/>
+  </svg>
+
+  <div class="title">
+    <div class="l1">Não trabalho para provar.</div>
+    <div class="l2">Trabalho para servir.</div>
+  </div>
+
+  <div class="rule"></div>
+
+  <p class="question">Quando me comparar com quem tem a sala cheia, pergunto:<br>
+    <b>continuaria a fazer isto se ninguém me elogiasse?</b></p>
+
+  <div class="spacer"></div>
+
+  <div class="verse">
+    <p class="skt">yasya sarve samārambhāḥ kāma-saṅkalpa-varjitāḥ<br>
+      jñānāgni-dagdha-karmāṇaṁ tam āhuḥ paṇḍitaṁ budhāḥ</p>
+    <p class="pt">Aquele cujos empreendimentos estão livres do desejo de gratificação dos sentidos e cujas ações foram queimadas pelo fogo do conhecimento perfeito é considerado sábio pelos sábios.</p>
+  </div>
+
+  <div class="label"><span>Caderno nº <i></i></span><span>de <i></i></span><span>a <i></i></span></div>
+</section>
+
+<!-- ============ VERSO / INTERIOR DA CAPA ============ -->
+<section class="page back">
+  <div class="ref"><span>Para os dias sem resultados</span><span>4 · 19</span></div>
+
+  <h2 class="h">A ação continua.<br><em>A motivação transforma-se.</em></h2>
+  <p class="sub">Não preciso de largar a ambição. Preciso de saber de onde ela vem.</p>
+
+  <div class="cols">
+    <div class="col ego">
+      <h4>Ego</h4>
+      <p>Preciso de crescer para provar o meu valor. Se outro professor enche a sala, sinto que o meu trabalho vale menos.</p>
+    </div>
+    <div class="col prop">
+      <h4>Propósito</h4>
+      <p>Quero crescer porque acredito no que ensino. Meço-me pela experiência de quem entrou hoje na sala.</p>
+    </div>
+  </div>
+
+  <div class="steps">
+    <h3>Quando a frustração chegar</h3>
+    <div class="step"><div class="n">1</div><div class="t"><b>Nomeia.</b> <q>Estou a medir o meu valor pelos números de outra pessoa.</q></div></div>
+    <div class="step"><div class="n">2</div><div class="t"><b>Volta ao que controlas.</b> Quem esteve hoje na aula saiu melhor do que entrou? O que posso melhorar na próxima?</div></div>
+    <div class="step"><div class="n">3</div><div class="t"><b>Separa o que é estratégia do que é ego.</b> Se faltam alunos, é um problema de trabalho — escreve 1 ação <span style="font-family:'Cormorant Garamond',serif;font-weight:700">•</span> para amanhã. Se falta reconhecimento, é um problema de ego — risca e segue.</div></div>
+    <div class="step"><div class="n">4</div><div class="t"><b>Oferece o resultado.</b> Faço o melhor que sei e entrego o fruto. A colheita não é minha.</div></div>
+  </div>
+
+  <div class="reflect">
+    <h3>Antes de um objetivo novo, responde com honestidade</h3>
+    <ul>
+      <li>Porque quero alcançar isto?</li>
+      <li>Se nunca ninguém o reconhecesse, continuaria a ser importante?</li>
+      <li>Caminho por convicção — ou por necessidade de provar alguma coisa?</li>
+    </ul>
+  </div>
+
+  <div class="close">
+    <p class="q">Não estou aqui para provar que sei ensinar.<br><span>Estou aqui para ensinar.</span></p>
+    <p class="sig">jñānāgni<br>o fogo do<br>conhecimento</p>
+  </div>
+</section>
+
+</body>
+</html>
